@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F8FA"/>
+      <stop offset="100%" stop-color="#E9EDF2"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101828" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#101828" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#101828" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassBody" x1="220" y1="130" x2="580" y2="670" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#F1F5F9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="bumper" x1="230" y1="130" x2="570" y2="670" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="250" y1="140" x2="490" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="685" rx="175" ry="26" fill="url(#shadow)"/>
+  <!-- Outer Frost Bumper -->
+  <rect x="248" y="128" width="304" height="534" rx="54" fill="url(#bumper)"/>
+  <rect x="258" y="138" width="284" height="514" rx="46" fill="url(#glassBody)" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- Inner Depth Rim -->
+  <rect x="266" y="146" width="268" height="498" rx="40" fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Camera Bezel -->
+  <rect x="278" y="160" width="122" height="122" rx="30" fill="#E2E8F0" fill-opacity="0.55" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="313" cy="195" r="21" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="313" cy="247" r="21" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="364" cy="221" r="21" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <!-- Magnetic Alignment Ring -->
+  <circle cx="400" cy="398" r="76" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="12"/>
+  <circle cx="400" cy="398" r="76" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="394" y="492" width="12" height="36" rx="6" fill="#FFFFFF" fill-opacity="0.85" stroke="#94A3B8" stroke-opacity="0.3"/>
+  <!-- Diagonal Studio Sheen -->
+  <path d="M266 196C266 168.386 288.386 146 316 146H460L266 470V196Z" fill="url(#sheen)"/>
+  <!-- Side Tactile Buttons -->
+  <rect x="243" y="246" width="5" height="42" rx="2.5" fill="#94A3B8"/>
+  <rect x="243" y="304" width="5" height="42" rx="2.5" fill="#94A3B8"/>
+  <rect x="552" y="276" width="5" height="64" rx="2.5" fill="#94A3B8"/>
+</svg>

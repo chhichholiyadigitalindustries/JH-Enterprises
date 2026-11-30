@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F8FA"/>
+      <stop offset="100%" stop-color="#E7ECF2"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101828" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#101828" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#101828" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dockBody" x1="140" y1="300" x2="660" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="padSurface" x1="160" y1="320" x2="640" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#101828"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="605" rx="280" ry="38" fill="url(#shadow)"/>
+  <!-- Main 3-in-1 Matte Aluminum & Soft-Touch Base -->
+  <rect x="130" y="328" width="540" height="236" rx="44" fill="#0F172A"/>
+  <rect x="130" y="308" width="540" height="236" rx="44" fill="url(#dockBody)" stroke="#475569" stroke-width="2"/>
+  <rect x="142" y="320" width="516" height="212" rx="34" fill="url(#padSurface)"/>
+  <!-- Magnetic Phone Pad (Left) -->
+  <circle cx="255" cy="426" r="78" fill="#172133" stroke="#334155" stroke-width="2"/>
+  <circle cx="255" cy="426" r="56" stroke="#3B82F6" stroke-opacity="0.7" stroke-width="4"/>
+  <rect x="251" y="492" width="8" height="22" rx="4" fill="#3B82F6" fill-opacity="0.7"/>
+  <!-- Earbuds Charging Recess (Center) -->
+  <rect x="366" y="370" width="112" height="112" rx="28" fill="#172133" stroke="#334155" stroke-width="2"/>
+  <circle cx="422" cy="426" r="24" stroke="#64748B" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Watch Puck Folded Module (Right) -->
+  <circle cx="568" cy="426" r="54" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <circle cx="568" cy="426" r="34" fill="#E2E8F0"/>
+  <circle cx="568" cy="426" r="18" fill="#CBD5E1"/>
+  <!-- Subtle Front Status Indicator -->
+  <rect x="386" y="551" width="28" height="4" rx="2" fill="#3B82F6"/>
+</svg>

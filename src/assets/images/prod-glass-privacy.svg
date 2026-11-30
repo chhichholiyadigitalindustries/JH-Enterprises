@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F8FA"/>
+      <stop offset="100%" stop-color="#E7ECF2"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101828" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#101828" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#101828" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="230" y1="120" x2="570" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1D2939"/>
+    </linearGradient>
+    <linearGradient id="glassLayer" x1="270" y1="150" x2="600" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FF" stop-opacity="0.88"/>
+      <stop offset="40%" stop-color="#DBEAFE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="280" y1="150" x2="500" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="686" rx="205" ry="26" fill="url(#shadow)"/>
+  <!-- Minimalist Smartphone Frame -->
+  <rect x="214" y="138" width="286" height="524" rx="44" fill="#101828" stroke="#334155" stroke-width="3"/>
+  <rect x="226" y="150" width="262" height="500" rx="34" fill="url(#screen)"/>
+  <!-- Subtle Dynamic Cutout -->
+  <rect x="318" y="166" width="78" height="20" rx="10" fill="#090D16"/>
+  <!-- Floating 9H Tempered Glass Sheet Offset -->
+  <rect x="304" y="148" width="280" height="516" rx="40" fill="url(#glassLayer)" stroke="#101828" stroke-width="3.5"/>
+  <rect x="311" y="155" width="266" height="502" rx="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+  <path d="M312 200C312 175.147 332.147 155 357 155H520L312 465V200Z" fill="url(#glint)"/>
+  <!-- Subtle Edge Bevel Highlight -->
+  <rect x="406" y="170" width="76" height="16" rx="8" fill="#101828" fill-opacity="0.16"/>
+  <!-- Minimal Precision Indicator -->
+  <circle cx="536" cy="610" r="14" fill="#2563EB" fill-opacity="0.14" stroke="#2563EB" stroke-width="1.5"/>
+  <path d="M530 610L534.5 614.5L543 605.5" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
